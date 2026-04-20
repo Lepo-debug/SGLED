@@ -1,0 +1,23 @@
+# --- SEGURANÇA (Arquivos Sensíveis) ---
+*.json
+.env
+firebase_config.json
+
+# --- PESO (Arquivos gerados pelo Java) ---
+target/
+bin/
+*.class
+*.exe
+*.jar
+
+# --- DOCUMENTOS E LOGS ---
+*.pdf
+*.log
+
+# --- CONFIGURAÇÕES DA IDE ---
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
